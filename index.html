@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Suit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="judul">Permainan SUIT</h1>
+
+    <div class="display">
+
+        <!-- PLAYER -->
+        <div class="inline">
+            <h2>Player</h2>
+            <p id="hasil-user">
+                <img id="hasil-user-img" src="image/batu gunting kertas/batu.png" width="150" height="150">
+            </p>
+
+            <div id="pilihan">
+                <button onclick="user('batu')">
+                    <img src="image/batu gunting kertas/batu.png" width="50" height="50">
+                </button>
+
+                <button onclick="user('gunting')">
+                    <img src="image/batu gunting kertas/gunting.png" width="50" height="50">
+                </button>
+
+                <button onclick="user('kertas')">
+                    <img src="image/batu gunting kertas/kertas.png" width="50" height="50">
+                </button>
+            </div>
+        </div>
+
+        <!-- BOT -->
+        <div class="inline">
+            <h2>BOT</h2>
+            <p id="hasil-komputer-img">
+                <img src="image/batu gunting kertas/batu.png" width="150" height="150">
+            </p>
+        </div>
+
+    </div>
+
+    <p id="hasil" class="menang">MULAI</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
